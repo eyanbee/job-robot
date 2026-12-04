@@ -1,45 +1,40 @@
 {
-  "lastUpdated": "2026-12-04T08:29:58.965Z",
+  "lastUpdated": "2026-12-04T17:22:03.213Z",
   "jobs": [
     {
-      "id": "arbeitnow-executive-assistant-london-19396",
-      "title": "Executive Assistant",
-      "company": "Conduct",
-      "platform": "Arbeitnow",
-      "location": "London, UK",
-      "salary": "Competitive",
-      "type": "Full-time",
+      "id": "remotive-1749306",
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies ",
+      "platform": "Remotive",
+      "location": "Worldwide",
+      "salary": "$20k -$35k",
+      "type": "freelance",
       "tags": [
-        "Operations"
+        "accounting",
+        "excel",
+        "research",
+        "data analysis",
+        "bookkeeping",
+        "google sheets",
+        "quickbooks",
+        "data entry",
+        "insurance",
+        "G Suite"
       ],
-      "postedAt": "2026-12-04T03:43:01.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/conduct/executive-assistant-london-19396"
+      "postedAt": "2026-12-02T20:02:27",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306"
     },
     {
-      "id": "jobicy-158683",
-      "title": "Senior Social Media & Content Manager",
-      "company": "Fieldguide",
+      "id": "jobicy-167407",
+      "title": "Senior Social Media Manager/Global Social Media Lead",
+      "company": "OKX",
       "platform": "Jobicy",
-      "location": "USA",
+      "location": "EMEA",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:27:13+00:00",
-      "url": "https://jobicy.com/jobs/158683-senior-social-media-content-manager"
-    },
-    {
-      "id": "arbeitnow-senior-ecommerce-manager-london-united-kingdom-408402",
-      "title": "Senior Ecommerce Manager",
-      "company": "Pattern",
-      "platform": "Arbeitnow",
-      "location": "London, United Kingdom",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Brand Management"
-      ],
-      "postedAt": "2026-12-04T03:27:16.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pattern/senior-ecommerce-manager-london-united-kingdom-408402"
+      "postedAt": "2026-12-04T10:20:41+00:00",
+      "url": "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead"
     },
     {
       "id": "remoteok-1138446",
@@ -56,18 +51,46 @@
       "url": "https://remoteOK.com/remote-jobs/remote-retail-e-commerce-coordinator-crossfit-1138446"
     },
     {
-      "id": "arbeitnow-seo-website-executive-cardiff-36845",
-      "title": "SEO & Website Executive",
-      "company": "Monzo",
+      "id": "arbeitnow-customer-success-manager-saas-rothenburg-282956",
+      "title": "Customer Success Manager (SaaS)",
+      "company": "Calenso AG",
       "platform": "Arbeitnow",
-      "location": "Cardiff",
+      "location": "Rothenburg",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Marketing & Community"
+        "Customer Service"
       ],
-      "postedAt": "2026-12-04T03:55:23.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/seo-website-executive-cardiff-36845"
+      "postedAt": "2026-12-04T16:00:53.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/calenso-ag/customer-success-manager-saas-rothenburg-282956"
+    },
+    {
+      "id": "remoteok-1138524",
+      "title": "Underground Transmission Engineer - U.S. Remote",
+      "company": "AECOM",
+      "platform": "RemoteOK",
+      "location": "US Only",
+      "salary": "$101481 - $140000",
+      "type": "Full-time",
+      "tags": [
+        "customer support"
+      ],
+      "postedAt": "2026-12-03T14:40:13+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524"
+    },
+    {
+      "id": "remoteok-1138518",
+      "title": "Director, Sales - Retail Analytics/Retail Media",
+      "company": "NielsenIQ",
+      "platform": "RemoteOK",
+      "location": "US Only",
+      "salary": "$117500 - $130000",
+      "type": "Full-time",
+      "tags": [
+        "customer support"
+      ],
+      "postedAt": "2026-12-03T12:40:25+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518"
     },
     {
       "id": "remoteok-1138503",
@@ -82,20 +105,6 @@
       ],
       "postedAt": "2026-12-03T08:00:08+00:00",
       "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-amer-clickhouse-1138503"
-    },
-    {
-      "id": "remoteok-1138479",
-      "title": "Food Operations Analyst",
-      "company": "Foodsmart",
-      "platform": "RemoteOK",
-      "location": "US Only",
-      "salary": "$55000 - $60000",
-      "type": "Full-time",
-      "tags": [
-        "customer support"
-      ],
-      "postedAt": "2026-12-03T00:20:20+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479"
     },
     {
       "id": "remoteok-1138478",
@@ -502,80 +511,32 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382"
     },
     {
-      "id": "remoteok-1138375",
-      "title": "Senior Customer Success Manager",
-      "company": "Ping Identity",
-      "platform": "RemoteOK",
-      "location": "US Only",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "customer support"
-      ],
-      "postedAt": "2026-12-01T00:20:32+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375"
-    },
-    {
-      "id": "arbeitnow-director-fund-accounting-london-173900",
-      "title": "Director, Fund Accounting",
-      "company": "Carta",
+      "id": "arbeitnow-growth-marketing-revenue-operations-manager-ai-automation-paris-paris-447074",
+      "title": "Growth & Marketing Revenue Operations Manager — AI & Automation",
+      "company": "Horizontradingsolutions",
       "platform": "Arbeitnow",
-      "location": "London",
+      "location": "Paris, Paris",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Fund Administration"
+        "Marketing"
       ],
-      "postedAt": "2026-12-04T03:55:21.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/carta/director-fund-accounting-london-173900"
+      "postedAt": "2026-12-04T15:55:28.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/growth-marketing-revenue-operations-manager-ai-automation-paris-paris-447074"
     },
     {
-      "id": "jobicy-166916",
-      "title": "Graduate Recruitment Analyst",
-      "company": "Canonical",
-      "platform": "Jobicy",
-      "location": "EMEA",
+      "id": "arbeitnow-office-operations-manager-london-444740",
+      "title": "Office Operations Manager",
+      "company": "Profound",
+      "platform": "Arbeitnow",
+      "location": "London, England",
       "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T04:35:51+00:00",
-      "url": "https://jobicy.com/jobs/166916-graduate-recruitment-analyst"
-    },
-    {
-      "id": "jobicy-158718",
-      "title": "Director, Clinical Study Management (Project Management)",
-      "company": "Alimentiv",
-      "platform": "Jobicy",
-      "location": "Ireland,  UK",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:27:32+00:00",
-      "url": "https://jobicy.com/jobs/158718-director-clinical-study-management-project-management"
-    },
-    {
-      "id": "jobicy-158756",
-      "title": "Principal Product Manager, AI Workflows",
-      "company": "Mural",
-      "platform": "Jobicy",
-      "location": "USA",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:28:12+00:00",
-      "url": "https://jobicy.com/jobs/158756-principal-product-manager-ai-workflows"
-    },
-    {
-      "id": "jobicy-158822",
-      "title": "Lead Engineer - AI Agent Voice Experience",
-      "company": "Cresta",
-      "platform": "Jobicy",
-      "location": "USA",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:30:01+00:00",
-      "url": "https://jobicy.com/jobs/158822-lead-engineer-ai-agent-voice-experience"
+      "type": "Full-time",
+      "tags": [
+        "Operations"
+      ],
+      "postedAt": "2026-12-04T12:40:12.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/profound/office-operations-manager-london-444740"
     },
     {
       "id": "arbeitnow-security-operations-manager-paris-263653",
@@ -592,1483 +553,1550 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/ledger/security-operations-manager-paris-263653"
     },
     {
-      "id": "arbeitnow-senior-manager-upstream-msat-oxford-212683",
-      "title": "Senior Manager, Upstream MSAT",
-      "company": "Summittherapeutics",
-      "platform": "Arbeitnow",
-      "location": "Oxford",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "CMC"
-      ],
-      "postedAt": "2026-12-04T06:55:19.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/summittherapeutics/senior-manager-upstream-msat-oxford-212683"
-    },
-    {
-      "id": "arbeitnow-associate-director-clinical-supply-management-uk-eu-oxford-zug-switzerland-dublin-ireland-397806",
-      "title": "Associate Director, Clinical Supply Management (UK/EU)",
-      "company": "Summittherapeutics",
-      "platform": "Arbeitnow",
-      "location": "Oxford, Zug Switzerland, Dublin Ireland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Supply Chain"
-      ],
-      "postedAt": "2026-12-04T06:55:19.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/summittherapeutics/associate-director-clinical-supply-management-uk-eu-oxford-zug-switzerland-dublin-ireland-397806"
-    },
-    {
-      "id": "arbeitnow-associate-director-clinical-supply-management-uk-eu-oxford-uk-dublin-ireland-183623",
-      "title": "Associate Director, Clinical Supply Management (UK/EU)",
-      "company": "Summittherapeutics",
-      "platform": "Arbeitnow",
-      "location": "Oxford, UK, Dublin Ireland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Supply Chain"
-      ],
-      "postedAt": "2026-12-04T06:55:19.000Z",
-      "url": "https://www.arbeitnow.ch/jobs/companies/summittherapeutics/associate-director-clinical-supply-management-uk-eu-oxford-uk-dublin-ireland-183623"
-    },
-    {
-      "id": "arbeitnow-regional-director-gsi-solutions-architecture-emea-london-9559",
-      "title": "Regional Director, GSI Solutions Architecture, EMEA",
-      "company": "Rubrik",
+      "id": "arbeitnow-senior-bi-analyst-12-month-contract-london-277947",
+      "title": "Senior BI Analyst (12-Month Contract)",
+      "company": "Ripple",
       "platform": "Arbeitnow",
       "location": "London",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Sales Engineering"
+        "Finance"
       ],
-      "postedAt": "2026-12-04T06:55:18.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/rubrik/regional-director-gsi-solutions-architecture-emea-london-9559"
+      "postedAt": "2026-12-04T15:55:29.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ripple/senior-bi-analyst-12-month-contract-london-277947"
     },
     {
-      "id": "arbeitnow-sr-solutions-engineer-mssp-24257",
-      "title": "Sr. Solutions Engineer ( MSSP )",
-      "company": "Sentinellabs",
+      "id": "arbeitnow-partner-solutions-engineer-southern-europe-479474",
+      "title": "Partner Solutions Engineer, Southern Europe",
+      "company": "Cribl",
       "platform": "Arbeitnow",
       "location": "Remote",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "46700 Partner SE & Global SA - EMEA"
+        "Sales"
       ],
-      "postedAt": "2026-12-04T06:55:18.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/sentinellabs/sr-solutions-engineer-mssp-24257"
+      "postedAt": "2026-12-04T15:55:28.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/cribl/partner-solutions-engineer-southern-europe-479474"
     },
     {
-      "id": "arbeitnow-staff-solutions-engineer-mssp-210568",
-      "title": "Staff Solutions Engineer ( MSSP )",
-      "company": "Sentinellabs",
+      "id": "arbeitnow-lead-ai-engineer-agents-automation-paris-paris-115590",
+      "title": "Lead AI Engineer - Agents & Automation",
+      "company": "Horizontradingsolutions",
       "platform": "Arbeitnow",
-      "location": "Remote",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "46700 Partner SE & Global SA - EMEA"
-      ],
-      "postedAt": "2026-12-04T06:55:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sentinellabs/staff-solutions-engineer-mssp-210568"
-    },
-    {
-      "id": "arbeitnow-relationship-manager-london-141701",
-      "title": "Relationship Manager - London",
-      "company": "Allica Bank",
-      "platform": "Arbeitnow",
-      "location": "London",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Distribution"
-      ],
-      "postedAt": "2026-12-04T06:40:11.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/relationship-manager-london-141701"
-    },
-    {
-      "id": "arbeitnow-compliance-cybersecurity-analyst-paris-494461",
-      "title": "Compliance & Cybersecurity Analyst",
-      "company": "Lifen",
-      "platform": "Arbeitnow",
-      "location": "Paris",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Tech"
-      ],
-      "postedAt": "2026-12-04T06:40:11.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lifen/compliance-cybersecurity-analyst-paris-494461"
-    },
-    {
-      "id": "arbeitnow-head-of-security-paris-443597",
-      "title": "Head of Security",
-      "company": "Morpho",
-      "platform": "Arbeitnow",
-      "location": "Paris",
+      "location": "Paris, Paris",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
         "Engineering"
       ],
-      "postedAt": "2026-12-04T06:40:11.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/morpho/head-of-security-paris-443597"
+      "postedAt": "2026-12-04T15:55:28.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/lead-ai-engineer-agents-automation-paris-paris-115590"
     },
     {
-      "id": "arbeitnow-growth-account-manager-london-57298",
-      "title": "Growth Account Manager",
-      "company": "Relay",
-      "platform": "Arbeitnow",
-      "location": "London - On-site",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Commercial"
-      ],
-      "postedAt": "2026-12-04T06:40:10.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/growth-account-manager-london-57298"
-    },
-    {
-      "id": "arbeitnow-head-of-emerging-enterprise-emea-apj-london-329887",
-      "title": "Head of Emerging Enterprise - EMEA & APJ",
-      "company": "Amplitude",
-      "platform": "Arbeitnow",
-      "location": "London",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Sales"
-      ],
-      "postedAt": "2026-12-04T06:40:09.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/amplitude/head-of-emerging-enterprise-emea-apj-london-329887"
-    },
-    {
-      "id": "arbeitnow-business-development-manager-street-manchester-478214",
-      "title": "Business Development Manager – Street",
-      "company": "Street Group",
-      "platform": "Arbeitnow",
-      "location": "Manchester",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Commercial"
-      ],
-      "postedAt": "2026-12-04T06:40:09.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/business-development-manager-street-manchester-478214"
-    },
-    {
-      "id": "arbeitnow-business-development-manager-spectre-manchester-147074",
-      "title": "Business Development Manager – Spectre",
-      "company": "Street Group",
-      "platform": "Arbeitnow",
-      "location": "Manchester",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Commercial"
-      ],
-      "postedAt": "2026-12-04T06:40:09.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/business-development-manager-spectre-manchester-147074"
-    },
-    {
-      "id": "arbeitnow-senior-manager-education-london-302282",
-      "title": "Senior Manager (Education)",
-      "company": "Faculty",
-      "platform": "Arbeitnow",
-      "location": "London",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Delivery"
-      ],
-      "postedAt": "2026-12-04T06:40:09.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-manager-education-london-302282"
-    },
-    {
-      "id": "arbeitnow-remote-quality-platform-lead-439167",
-      "title": "Quality Platform Lead",
-      "company": "Vio",
+      "id": "arbeitnow-senior-consulting-engineer-54523",
+      "title": "Senior Consulting Engineer",
+      "company": "mongodb",
       "platform": "Arbeitnow",
       "location": "Remote",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Engineering & Technology"
+        "PS Field Delivery"
       ],
-      "postedAt": "2026-12-04T06:40:09.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167"
+      "postedAt": "2026-12-04T15:55:26.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mongodb/senior-consulting-engineer-54523"
     },
     {
-      "id": "arbeitnow-remote-workforce-planning-expert-288669",
-      "title": "Workforce Planning Expert",
-      "company": "Vio",
+      "id": "arbeitnow-director-of-product-cambridge-473263",
+      "title": "Director of Product",
+      "company": "Riverlane",
+      "platform": "Arbeitnow",
+      "location": "Cambridge",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Product"
+      ],
+      "postedAt": "2026-12-04T15:55:26.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/riverlane/director-of-product-cambridge-473263"
+    },
+    {
+      "id": "arbeitnow-senior-product-designer-product-experience-478401",
+      "title": "Senior Product Designer - Product & Experience",
+      "company": "capco",
       "platform": "Arbeitnow",
       "location": "Remote",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Operations & Facilities"
+        "Innovation & Design"
       ],
-      "postedAt": "2026-12-04T06:40:09.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-workforce-planning-expert-288669"
+      "postedAt": "2026-12-04T15:55:25.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-product-designer-product-experience-478401"
     },
     {
-      "id": "arbeitnow-csm-i-growth-expansion-world-434525",
-      "title": "CSM I Growth + Expansion",
-      "company": "Hipeople Official",
+      "id": "arbeitnow-senior-product-manager-h-f-19905",
+      "title": "Senior Product Manager  H/F",
+      "company": "capco",
       "platform": "Arbeitnow",
-      "location": "World",
+      "location": "Remote",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "GTM"
+        "Innovation & Design"
       ],
-      "postedAt": "2026-12-04T06:40:08.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hipeople-official/csm-i-growth-expansion-world-434525"
+      "postedAt": "2026-12-04T15:55:25.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/capco/senior-product-manager-h-f-19905"
     },
     {
-      "id": "arbeitnow-sales-development-representative-uk-london-390837",
-      "title": "Sales development representative (UK)",
-      "company": "Writer",
+      "id": "arbeitnow-manager-data-management-h-f-182148",
+      "title": "Manager - Data Management H/F",
+      "company": "capco",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Data & Analytics"
+      ],
+      "postedAt": "2026-12-04T15:55:25.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/capco/manager-data-management-h-f-182148"
+    },
+    {
+      "id": "arbeitnow-genesys-solution-architect-182403",
+      "title": "Genesys Solution Architect",
+      "company": "capco",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Business Consulting"
+      ],
+      "postedAt": "2026-12-04T15:55:25.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/capco/genesys-solution-architect-182403"
+    },
+    {
+      "id": "arbeitnow-forward-deployed-engineer-marketing-practice-manager-united-kingdom-489338",
+      "title": "Forward Deployed Engineer, Marketing Practice Manager",
+      "company": "Smartcat",
+      "platform": "Arbeitnow",
+      "location": "United Kingdom",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [],
+      "postedAt": "2026-12-04T15:46:01.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/smartcat/forward-deployed-engineer-marketing-practice-manager-united-kingdom-489338"
+    },
+    {
+      "id": "arbeitnow-senior-product-manager-united-kingdom-46119",
+      "title": "Senior Product Manager",
+      "company": "Develocity",
+      "platform": "Arbeitnow",
+      "location": "United Kingdom",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [],
+      "postedAt": "2026-12-04T15:45:59.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/develocity/senior-product-manager-united-kingdom-46119"
+    },
+    {
+      "id": "arbeitnow-implementation-engineer-london-52915",
+      "title": "Implementation Engineer",
+      "company": "Plaid",
+      "platform": "Arbeitnow",
+      "location": "London Office",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "All Departments"
+      ],
+      "postedAt": "2026-12-04T15:40:18.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plaid/implementation-engineer-london-52915"
+    },
+    {
+      "id": "arbeitnow-sales-engineer-london-499169",
+      "title": "Sales Engineer",
+      "company": "Plaid",
+      "platform": "Arbeitnow",
+      "location": "London Office",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "All Departments"
+      ],
+      "postedAt": "2026-12-04T15:40:18.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plaid/sales-engineer-london-499169"
+    },
+    {
+      "id": "arbeitnow-legal-counsel-europe-london-349688",
+      "title": "Legal Counsel, Europe",
+      "company": "Plaid",
+      "platform": "Arbeitnow",
+      "location": "London Office",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "All Departments"
+      ],
+      "postedAt": "2026-12-04T15:40:18.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plaid/legal-counsel-europe-london-349688"
+    },
+    {
+      "id": "arbeitnow-head-of-growth-london-200660",
+      "title": "Head of Growth",
+      "company": "Deducta",
+      "platform": "Arbeitnow",
+      "location": "London (London Bridge)",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Operations"
+      ],
+      "postedAt": "2026-12-04T15:40:17.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deducta/head-of-growth-london-200660"
+    },
+    {
+      "id": "arbeitnow-workplace-coordinator-london-347315",
+      "title": "Workplace Coordinator",
+      "company": "Kaluza",
       "platform": "Arbeitnow",
       "location": "London, UK",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
+        "People"
+      ],
+      "postedAt": "2026-12-04T15:40:17.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/workplace-coordinator-london-347315"
+    },
+    {
+      "id": "arbeitnow-senior-engineer-london-134928",
+      "title": "Senior Engineer",
+      "company": "Kaluza",
+      "platform": "Arbeitnow",
+      "location": "London, UK",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Engineering"
+      ],
+      "postedAt": "2026-12-04T15:40:17.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/senior-engineer-london-134928"
+    },
+    {
+      "id": "arbeitnow-director-regulatory-compliance-emea-excl-uk-amsterdam-16818",
+      "title": "Director, Regulatory Compliance, EMEA (excl UK)",
+      "company": "Airwallex",
+      "platform": "Arbeitnow",
+      "location": "NL - Amsterdam",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Regulatory & Compliance"
+      ],
+      "postedAt": "2026-12-04T15:40:17.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/director-regulatory-compliance-emea-excl-uk-amsterdam-16818"
+    },
+    {
+      "id": "arbeitnow-account-executive-sme-growth-benelux-amsterdam-178205",
+      "title": "Account Executive, SME & Growth - BENELUX",
+      "company": "Airwallex",
+      "platform": "Arbeitnow",
+      "location": "NL - Amsterdam",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "SME & Growth Business"
+      ],
+      "postedAt": "2026-12-04T15:40:17.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/account-executive-sme-growth-benelux-amsterdam-178205"
+    },
+    {
+      "id": "arbeitnow-senior-mobile-engineer-ios-global-payments-london-216398",
+      "title": "Senior Mobile Engineer (iOS), Global Payments",
+      "company": "Airwallex",
+      "platform": "Arbeitnow",
+      "location": "UK - London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Engineering"
+      ],
+      "postedAt": "2026-12-04T15:40:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-mobile-engineer-ios-global-payments-london-216398"
+    },
+    {
+      "id": "arbeitnow-senior-network-engineer-london-405179",
+      "title": "Senior Network Engineer",
+      "company": "Wayve",
+      "platform": "Arbeitnow",
+      "location": "London, United Kingdom",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Vehicle SW Engineering"
+      ],
+      "postedAt": "2026-12-04T15:40:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/senior-network-engineer-london-405179"
+    },
+    {
+      "id": "arbeitnow-people-operations-associate-london-244494",
+      "title": "People Operations Associate",
+      "company": "Wayve",
+      "platform": "Arbeitnow",
+      "location": "London, United Kingdom",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "People & Talent"
+      ],
+      "postedAt": "2026-12-04T15:40:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/people-operations-associate-london-244494"
+    },
+    {
+      "id": "arbeitnow-senior-demand-generation-manager-london-344402",
+      "title": "Senior Demand Generation Manager",
+      "company": "Sona",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "GTM"
+      ],
+      "postedAt": "2026-12-04T15:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sona/senior-demand-generation-manager-london-344402"
+    },
+    {
+      "id": "arbeitnow-ecosystem-startups-account-director-london-197644",
+      "title": "Ecosystem Startups, Account Director",
+      "company": "Openai",
+      "platform": "Arbeitnow",
+      "location": "London, UK",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Go To Market"
+      ],
+      "postedAt": "2026-12-04T15:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/ecosystem-startups-account-director-london-197644"
+    },
+    {
+      "id": "arbeitnow-staff-product-manager-cards-london-30249",
+      "title": "Staff Product Manager, Cards",
+      "company": "LemFi",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Wealth & Issuing"
+      ],
+      "postedAt": "2026-12-04T15:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lemfi/staff-product-manager-cards-london-30249"
+    },
+    {
+      "id": "arbeitnow-manager-commercial-sales-uk-london-366066",
+      "title": "Manager, Commercial Sales - UK",
+      "company": "Zip",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
         "Sales"
       ],
-      "postedAt": "2026-12-04T06:40:08.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/sales-development-representative-uk-london-390837"
+      "postedAt": "2026-12-04T15:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zip/manager-commercial-sales-uk-london-366066"
     },
     {
-      "id": "arbeitnow-data-ia-product-manager-lille-341908",
-      "title": "Data & IA Product Manager",
-      "company": "Hubvisory",
+      "id": "arbeitnow-commercial-account-executive-london-3522",
+      "title": "Commercial Account Executive",
+      "company": "Zip",
       "platform": "Arbeitnow",
-      "location": "Lille, Hauts-de-France, France",
+      "location": "London",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Product Excellence"
+        "Sales"
       ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/data-ia-product-manager-lille-341908"
+      "postedAt": "2026-12-04T15:40:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zip/commercial-account-executive-london-3522"
     },
     {
-      "id": "arbeitnow-partial-discharge-data-scientist-amsterdam-394999",
-      "title": "Partial Discharge Data Scientist",
-      "company": "Optics11",
+      "id": "arbeitnow-senior-field-sales-account-executive-rotterdam-380168",
+      "title": "Senior Field Sales Account Executive - Rotterdam",
+      "company": "Lightspeedhq",
       "platform": "Arbeitnow",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "location": "Rotterdam",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "R&D"
+        "Sales"
       ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/partial-discharge-data-scientist-amsterdam-394999"
+      "postedAt": "2026-12-04T15:40:15.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lightspeedhq/senior-field-sales-account-executive-rotterdam-380168"
     },
     {
-      "id": "arbeitnow-software-test-engineer-amsterdam-269154",
-      "title": "Software Test Engineer",
-      "company": "Optics11",
+      "id": "arbeitnow-senior-field-sales-representative-the-hague-285616",
+      "title": "Senior Field Sales Representative - The Hague",
+      "company": "Lightspeedhq",
       "platform": "Arbeitnow",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "location": "The Hague",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "R&D"
+        "Sales"
       ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/software-test-engineer-amsterdam-269154"
+      "postedAt": "2026-12-04T15:40:15.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lightspeedhq/senior-field-sales-representative-the-hague-285616"
     },
     {
-      "id": "arbeitnow-it-director-amsterdam-130517",
-      "title": "IT Director",
-      "company": "Optics11",
+      "id": "arbeitnow-research-assistant-cell-biology-contractor-london-257804",
+      "title": "Research Assistant – Cell Biology (Contractor)",
+      "company": "Relationrx",
       "platform": "Arbeitnow",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "location": "London",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "IT"
+        "Discovery"
       ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/it-director-amsterdam-130517"
+      "postedAt": "2026-12-04T15:40:14.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/relationrx/research-assistant-cell-biology-contractor-london-257804"
     },
     {
-      "id": "arbeitnow-senior-project-manager-amsterdam-268030",
-      "title": "Senior Project Manager",
-      "company": "Optics11",
+      "id": "arbeitnow-security-lead-remote-netherlands-222388",
+      "title": "Security Lead (Remote - Netherlands)",
+      "company": "EverAI",
       "platform": "Arbeitnow",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "R&D"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-project-manager-amsterdam-268030"
-    },
-    {
-      "id": "arbeitnow-senior-embedded-software-test-engineer-amsterdam-367324",
-      "title": "Senior Embedded Software Test Engineer",
-      "company": "Optics11",
-      "platform": "Arbeitnow",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "location": "Netherlands",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
         "R&D"
       ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-embedded-software-test-engineer-amsterdam-367324"
+      "postedAt": "2026-12-04T15:40:14.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/everai/security-lead-remote-netherlands-222388"
     },
     {
-      "id": "arbeitnow-senior-product-manager-software-amsterdam-388180",
-      "title": "Senior Product Manager Software",
-      "company": "Optics11",
+      "id": "arbeitnow-remote-staff-data-scientist-306690",
+      "title": "Staff Data Scientist",
+      "company": "Duck Duck Go",
       "platform": "Arbeitnow",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "location": "Remote",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Product Management"
+        "Data Science"
       ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-product-manager-software-amsterdam-388180"
+      "postedAt": "2026-12-04T15:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690"
     },
     {
-      "id": "arbeitnow-senior-business-analist-pensioenen-utrecht-15524",
-      "title": "Senior Business Analist Pensioenen",
-      "company": "IG&H",
+      "id": "arbeitnow-security-lead-remote-uk-united-kingdom-245318",
+      "title": "Security Lead (Remote - UK)",
+      "company": "EverAI",
       "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
+      "location": "United Kingdom",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Business Engineering - Pensions"
+        "R&D"
       ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-business-analist-pensioenen-utrecht-15524"
+      "postedAt": "2026-12-04T15:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/everai/security-lead-remote-uk-united-kingdom-245318"
     },
     {
-      "id": "arbeitnow-senior-proces-consultant-utrecht-130855",
-      "title": "Senior Proces Consultant",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Process Excellence (MLC)"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-proces-consultant-utrecht-130855"
-    },
-    {
-      "id": "arbeitnow-consultant-enterprise-architecture-utrecht-176676",
-      "title": "Consultant Enterprise Architecture",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "IT Strategy & Architecture"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/consultant-enterprise-architecture-utrecht-176676"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-relex-utrecht-418086",
-      "title": "Senior Consultant RELEX",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "BE - Retail"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-consultant-relex-utrecht-418086"
-    },
-    {
-      "id": "arbeitnow-medior-consultant-data-strategy-governance-utrecht-210515",
-      "title": "Medior Consultant Data Strategy & Governance",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Data & AI"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/medior-consultant-data-strategy-governance-utrecht-210515"
-    },
-    {
-      "id": "arbeitnow-senior-data-scientist-utrecht-156500",
-      "title": "Senior Data Scientist",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Data & AI"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-data-scientist-utrecht-156500"
-    },
-    {
-      "id": "arbeitnow-manager-data-ai-utrecht-479440",
-      "title": "Manager Data & AI",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Data & AI"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/manager-data-ai-utrecht-479440"
-    },
-    {
-      "id": "arbeitnow-projectleider-data-ai-utrecht-98036",
-      "title": "Projectleider Data & AI",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Data & AI"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/projectleider-data-ai-utrecht-98036"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-health-technology-data-utrecht-215965",
-      "title": "Senior Consultant Health Technology & Data",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Health - Tech"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-consultant-health-technology-data-utrecht-215965"
-    },
-    {
-      "id": "arbeitnow-medior-consultant-health-technology-data-utrecht-344432",
-      "title": "Medior Consultant Health Technology & Data",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Health - Tech"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/medior-consultant-health-technology-data-utrecht-344432"
-    },
-    {
-      "id": "arbeitnow-senior-information-security-officer-iso-utrecht-35234",
-      "title": "Senior Information Security Officer (ISO)",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Beter Healthcare"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-information-security-officer-iso-utrecht-35234"
-    },
-    {
-      "id": "arbeitnow-chief-information-security-officer-ciso-utrecht-3484",
-      "title": "Chief Information Security Officer (CISO)",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Beter Healthcare"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/chief-information-security-officer-ciso-utrecht-3484"
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-utrecht-310043",
-      "title": "Senior Project Manager",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Cloudnation"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-project-manager-utrecht-310043"
-    },
-    {
-      "id": "arbeitnow-senior-epic-consultant-utrecht-45202",
-      "title": "Senior Epic consultant",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Beter Healthcare"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-epic-consultant-utrecht-45202"
-    },
-    {
-      "id": "arbeitnow-senior-claimbehandelaar-schadeverzekeringen-utrecht-440645",
-      "title": "Senior Claimbehandelaar Schadeverzekeringen",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Solutions - Insurance"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-claimbehandelaar-schadeverzekeringen-utrecht-440645"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-manager-health-utrecht-377598",
-      "title": "Senior Consultant / Manager Health",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Health"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-consultant-manager-health-utrecht-377598"
-    },
-    {
-      "id": "arbeitnow-senior-business-analist-acceptatie-utrecht-360708",
-      "title": "Senior Business Analist acceptatie",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Solutions - Insurance"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-business-analist-acceptatie-utrecht-360708"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-relex-space-assortment-utrecht-394015",
-      "title": "Senior Consultant RELEX Space & Assortment",
-      "company": "IG&H",
-      "platform": "Arbeitnow",
-      "location": "Utrecht, Utrecht, Nederland",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "BE - Retail"
-      ],
-      "postedAt": "2026-12-04T06:31:12.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-consultant-relex-space-assortment-utrecht-394015"
-    },
-    {
-      "id": "arbeitnow-post-doctorat-en-intelligence-artificielle-pour-le-decodage-de-signaux-cerebraux-eeg-meg-cdd-18-mois-de-droit-public-brest-71499",
-      "title": "Post-doctorat en Intelligence Artificielle pour le décodage de signaux cérébraux (EEG/MEG) – CDD 18 mois de droit public",
-      "company": "Institut Mines-Télécom",
-      "platform": "Arbeitnow",
-      "location": "Brest, Bretagne, France",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Data analytics et Intelligence artificielle"
-      ],
-      "postedAt": "2026-12-04T06:31:10.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorat-en-intelligence-artificielle-pour-le-decodage-de-signaux-cerebraux-eeg-meg-cdd-18-mois-de-droit-public-brest-71499"
-    },
-    {
-      "id": "arbeitnow-post-doctorante-en-genie-civil-valorisation-des-sediments-fins-dans-des-amenagements-lies-a-la-gestion-de-leau-cdd-14-mois-imt-mines-ales-4773",
-      "title": "Post-doctorant(e) en génie civil – Valorisation des sédiments fins dans des aménagements liés à la gestion de l’eau - CDD 14 mois - IMT Mines Alès",
-      "company": "Institut Mines-Télécom",
-      "platform": "Arbeitnow",
-      "location": "Alès, Occitanie, France",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Matériaux à haute performance et éco-matériaux"
-      ],
-      "postedAt": "2026-12-04T06:31:10.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-en-genie-civil-valorisation-des-sediments-fins-dans-des-amenagements-lies-a-la-gestion-de-leau-cdd-14-mois-imt-mines-ales-4773"
-    },
-    {
-      "id": "arbeitnow-post-doctorat-en-robotique-et-vision-par-ordinateur-cdd-24-mois-brest-482375",
-      "title": "Post-doctorat en Robotique et Vision par Ordinateur – CDD 24 mois",
-      "company": "Institut Mines-Télécom",
-      "platform": "Arbeitnow",
-      "location": "Brest, Bretagne, France",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Electronique et mécanique"
-      ],
-      "postedAt": "2026-12-04T06:31:10.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorat-en-robotique-et-vision-par-ordinateur-cdd-24-mois-brest-482375"
-    },
-    {
-      "id": "arbeitnow-stage-developpement-de-projets-de-stockage-denergie-par-batteries-bess-avignon-170554",
-      "title": "Stage – Développement de projets de stockage d’energie par batteries (BESS) (F/H/X)",
-      "company": "Novar Nederland BV",
-      "platform": "Arbeitnow",
-      "location": "Avignon, Provence-Alpes-Côte-d'Azur, Frankrijk",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "France"
-      ],
-      "postedAt": "2026-12-04T06:31:07.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/novar-nederland-bv/stage-developpement-de-projets-de-stockage-denergie-par-batteries-bess-avignon-170554"
-    },
-    {
-      "id": "arbeitnow-remote-cad-implementation-application-support-engineer-public-safety-france-1750",
-      "title": "CAD Implementation / Application Support Engineer (Public Safety)",
-      "company": "Intetics 2",
+      "id": "arbeitnow-security-lead-remote-france-439107",
+      "title": "Security Lead (Remote - France)",
+      "company": "EverAI",
       "platform": "Arbeitnow",
       "location": "France",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Information Technology and Services",
-        "Remote"
+        "R&D"
       ],
-      "postedAt": "2026-12-04T05:20:09.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750"
+      "postedAt": "2026-12-04T15:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/everai/security-lead-remote-france-439107"
     },
     {
-      "id": "jobicy-166918",
-      "title": "Middle/Senior General QA Engineer (Java)",
+      "id": "arbeitnow-validation-robotics-engineer-zurich-336554",
+      "title": "Validation Robotics Engineer",
+      "company": "CDDS AG",
+      "platform": "Arbeitnow",
+      "location": "Zürich",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Development"
+      ],
+      "postedAt": "2026-12-04T15:30:48.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/validation-robotics-engineer-zurich-336554"
+    },
+    {
+      "id": "arbeitnow-senior-test-automation-engineer-playwright-zurich-441999",
+      "title": "Senior Test Automation Engineer - Playwright",
+      "company": "Coopers Group AG",
+      "platform": "Arbeitnow",
+      "location": "Zürich",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Quality Assurance",
+        "Inspection"
+      ],
+      "postedAt": "2026-12-04T14:31:09.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-automation-engineer-playwright-zurich-441999"
+    },
+    {
+      "id": "arbeitnow-risk-consultant-utrecht-488847",
+      "title": "Risk Consultant",
+      "company": "Securance Advisory",
+      "platform": "Arbeitnow",
+      "location": "Utrecht",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Compliance",
+        "Security"
+      ],
+      "postedAt": "2026-12-04T14:31:07.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/securance-advisory/risk-consultant-utrecht-488847"
+    },
+    {
+      "id": "arbeitnow-junior-business-risk-analyst-utrecht-256593",
+      "title": "Junior Business Risk Analyst",
+      "company": "Securance Advisory",
+      "platform": "Arbeitnow",
+      "location": "Utrecht",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Compliance",
+        "Security"
+      ],
+      "postedAt": "2026-12-04T14:31:07.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/securance-advisory/junior-business-risk-analyst-utrecht-256593"
+    },
+    {
+      "id": "arbeitnow-responsable-controle-qualite-berric-76329",
+      "title": "Responsable Laboratoire qualité F/H/X",
+      "company": "SYMRISE",
+      "platform": "Arbeitnow",
+      "location": "Berric",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Quality Management"
+      ],
+      "postedAt": "2026-12-04T14:17:41.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/symrise/responsable-controle-qualite-berric-76329"
+    },
+    {
+      "id": "arbeitnow-projektleitung-steuer-und-finanzpolitik-pensum-80-100-zurich-387233",
+      "title": "Projektleitung Steuer- und Finanzpolitik (Pensum 80-100%)",
+      "company": "two.jobs",
+      "platform": "Arbeitnow",
+      "location": "Zürich",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Public Relations",
+        "Corporate Communication"
+      ],
+      "postedAt": "2026-12-04T14:01:11.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/projektleitung-steuer-und-finanzpolitik-pensum-80-100-zurich-387233"
+    },
+    {
+      "id": "arbeitnow-technicien-de-services-informatiques-saint-georges-dorques-90753",
+      "title": "Technicien de services informatiques",
+      "company": "NANORESEAUX",
+      "platform": "Arbeitnow",
+      "location": "Saint-Georges-d'Orques",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Helpdesk"
+      ],
+      "postedAt": "2026-12-04T13:31:22.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nanoreseaux/technicien-de-services-informatiques-saint-georges-dorques-90753"
+    },
+    {
+      "id": "jobicy-167452",
+      "title": "Enterprise Account Executive - Chicago",
+      "company": "Doppel",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:59:04+00:00",
+      "url": "https://jobicy.com/jobs/167452-enterprise-account-executive-chicago-4"
+    },
+    {
+      "id": "jobicy-167451",
+      "title": "Sales Development Representative - San Antonio / Austin TX",
+      "company": "Expressable",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:58:48+00:00",
+      "url": "https://jobicy.com/jobs/167451-sales-development-representative-san-antonio-austin-tx"
+    },
+    {
+      "id": "jobicy-167450",
+      "title": "Director, Credit Risk, HELOC",
+      "company": "Upgrade",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:58:30+00:00",
+      "url": "https://jobicy.com/jobs/167450-director-credit-risk-heloc"
+    },
+    {
+      "id": "jobicy-167449",
+      "title": "Head of Legal & Compliance",
+      "company": "GreenLight Workforce Solutions Inc",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Contract",
+      "tags": [],
+      "postedAt": "2026-12-04T12:58:28+00:00",
+      "url": "https://jobicy.com/jobs/167449-head-of-legal-compliance"
+    },
+    {
+      "id": "jobicy-167447",
+      "title": "VP of Operations",
+      "company": "Teamshares",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:58:01+00:00",
+      "url": "https://jobicy.com/jobs/167447-vp-of-operations-2"
+    },
+    {
+      "id": "jobicy-167446",
+      "title": "Speech-Language Pathologist",
+      "company": "Expressable",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Part-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:57:59+00:00",
+      "url": "https://jobicy.com/jobs/167446-speech-language-pathologist"
+    },
+    {
+      "id": "jobicy-167445",
+      "title": "Global Key Accounts Director",
+      "company": "Airalo",
+      "platform": "Jobicy",
+      "location": "Spain,  UAE,  UK",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:57:57+00:00",
+      "url": "https://jobicy.com/jobs/167445-global-key-accounts-director"
+    },
+    {
+      "id": "jobicy-167443",
+      "title": "Vertical Communications Contractor: Consumer Verticals (FTC)",
+      "company": "GreenLight Workforce Solutions Inc",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Contract",
+      "tags": [],
+      "postedAt": "2026-12-04T12:57:55+00:00",
+      "url": "https://jobicy.com/jobs/167443-vertical-communications-contractor-consumer-verticals-ftc"
+    },
+    {
+      "id": "jobicy-167442",
+      "title": "Channel Account Manager - NorCal / Northwest",
+      "company": "Doppel",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:57:53+00:00",
+      "url": "https://jobicy.com/jobs/167442-channel-account-manager-norcal-northwest"
+    },
+    {
+      "id": "jobicy-167441",
+      "title": "Financial Controller - Industrial Services Industry",
+      "company": "Teamshares",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T12:57:50+00:00",
+      "url": "https://jobicy.com/jobs/167441-financial-controller-industrial-services-industry"
+    },
+    {
+      "id": "arbeitnow-senior-sales-manager-omnicom-london-301031",
+      "title": "Senior Sales Manager, Omnicom",
+      "company": "Captify",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Sales"
+      ],
+      "postedAt": "2026-12-04T12:55:18.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/captify/senior-sales-manager-omnicom-london-301031"
+    },
+    {
+      "id": "arbeitnow-director-marketing-london-united-kingdom-214675",
+      "title": "Director, Marketing (London, United Kingdom)",
+      "company": "figma",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Marketing"
+      ],
+      "postedAt": "2026-12-04T12:55:17.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/figma/director-marketing-london-united-kingdom-214675"
+    },
+    {
+      "id": "arbeitnow-senior-enterprise-customer-success-manager-uk-london-18368",
+      "title": "Senior Enterprise Customer Success Manager - UK",
+      "company": "Fastly",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Customer Success Management"
+      ],
+      "postedAt": "2026-12-04T12:55:17.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fastly/senior-enterprise-customer-success-manager-uk-london-18368"
+    },
+    {
+      "id": "arbeitnow-senior-salesforce-developer-mendrisio-349867",
+      "title": "Senior Salesforce Developer",
+      "company": "nozominetworks",
+      "platform": "Arbeitnow",
+      "location": "Mendrisio",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "IT"
+      ],
+      "postedAt": "2026-12-04T12:55:17.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/nozominetworks/senior-salesforce-developer-mendrisio-349867"
+    },
+    {
+      "id": "arbeitnow-senior-director-corporate-legal-solutions-emea-382374",
+      "title": "Senior Director, Corporate Legal Solutions EMEA",
+      "company": "Harborglobal",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Corporate Legal Solutions"
+      ],
+      "postedAt": "2026-12-04T12:55:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/harborglobal/senior-director-corporate-legal-solutions-emea-382374"
+    },
+    {
+      "id": "arbeitnow-data-scientist-london-339863",
+      "title": "Data Scientist",
+      "company": "Anaplan",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "AI Product Management and Engineering"
+      ],
+      "postedAt": "2026-12-04T12:55:16.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/anaplan/data-scientist-london-339863"
+    },
+    {
+      "id": "arbeitnow-assistante-chef-de-projet-marketing-b-the-orchard-stage-europe-paris-259114",
+      "title": "Assistant.e chef de projet marketing F/H/NB - The Orchard - stage",
+      "company": "sonymusicentertainment",
+      "platform": "Arbeitnow",
+      "location": "Europe, Paris",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "SME France"
+      ],
+      "postedAt": "2026-12-04T12:55:16.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/sonymusicentertainment/assistante-chef-de-projet-marketing-b-the-orchard-stage-europe-paris-259114"
+    },
+    {
+      "id": "arbeitnow-qa-engineer-77273",
+      "title": "QA Engineer",
+      "company": "nice",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "VM - FMC"
+      ],
+      "postedAt": "2026-12-04T12:55:16.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/nice/qa-engineer-77273"
+    },
+    {
+      "id": "arbeitnow-lead-solution-architect-214057",
+      "title": "Lead Solution Architect",
+      "company": "nice",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Actimize",
+        "Management"
+      ],
+      "postedAt": "2026-12-04T12:55:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-solution-architect-214057"
+    },
+    {
+      "id": "arbeitnow-product-manager-delivery-edinburgh-249055",
+      "title": "Product Manager - Delivery",
+      "company": "Fanduel",
+      "platform": "Arbeitnow",
+      "location": "Edinburgh",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Product"
+      ],
+      "postedAt": "2026-12-04T12:55:15.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/product-manager-delivery-edinburgh-249055"
+    },
+    {
+      "id": "arbeitnow-staff-founders-associate-london-115105",
+      "title": "Staff, Founders' Associate",
+      "company": "Cypress Labs",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Growth & Operations"
+      ],
+      "postedAt": "2026-12-04T12:40:14.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cypress-labs/staff-founders-associate-london-115105"
+    },
+    {
+      "id": "arbeitnow-founding-sales-uk-publishers-agencies-paris-452526",
+      "title": "Founding Sales UK - Publishers & Agencies",
+      "company": "Lemrock",
+      "platform": "Arbeitnow",
+      "location": "Paris",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Sales"
+      ],
+      "postedAt": "2026-12-04T12:40:14.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemrock/founding-sales-uk-publishers-agencies-paris-452526"
+    },
+    {
+      "id": "arbeitnow-remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
+      "company": "LILT (Production)",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085"
+    },
+    {
+      "id": "arbeitnow-remote-website-localization-tester-tech-marketing-website-uat-268748",
+      "title": "Website Localization Tester (Tech Marketing) – Website UAT",
+      "company": "LILT (Production)",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748"
+    },
+    {
+      "id": "arbeitnow-remote-legal-policy-reviewer-website-localization-multiple-languages-168663",
+      "title": "Legal & Policy Reviewer – Website Localization | Multiple Languages",
+      "company": "LILT (Production)",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-reviewer-website-localization-multiple-languages-168663"
+    },
+    {
+      "id": "arbeitnow-remote-tech-marketing-reviewer-website-localization-multiple-languages-346345",
+      "title": "Tech Marketing Reviewer – Website Localization | Multiple Languages",
+      "company": "LILT (Production)",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-tech-marketing-reviewer-website-localization-multiple-languages-346345"
+    },
+    {
+      "id": "arbeitnow-remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
+      "company": "LILT (Production)",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440"
+    },
+    {
+      "id": "arbeitnow-remote-legal-policy-localization-tester-website-uat-276613",
+      "title": "Legal & Policy Localization Tester – Website UAT",
+      "company": "LILT (Production)",
+      "platform": "Arbeitnow",
+      "location": "Remote",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-localization-tester-website-uat-276613"
+    },
+    {
+      "id": "arbeitnow-junior-pricing-data-scientist-london-345823",
+      "title": "Junior Pricing Data Scientist",
+      "company": "Marshmallow",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Pricing"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/marshmallow/junior-pricing-data-scientist-london-345823"
+    },
+    {
+      "id": "arbeitnow-complex-credit-hire-handler-london-299970",
+      "title": "Complex Credit Hire Handler",
+      "company": "Marshmallow",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Third Party Claims"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/marshmallow/complex-credit-hire-handler-london-299970"
+    },
+    {
+      "id": "arbeitnow-credit-hire-handler-london-51768",
+      "title": "Credit Hire Handler",
+      "company": "Marshmallow",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Third Party Claims"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/marshmallow/credit-hire-handler-london-51768"
+    },
+    {
+      "id": "arbeitnow-pricing-data-scientist-london-275446",
+      "title": "Pricing Data Scientist",
+      "company": "Marshmallow",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Pricing"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/marshmallow/pricing-data-scientist-london-275446"
+    },
+    {
+      "id": "arbeitnow-product-design-london-152596",
+      "title": "Product Design",
+      "company": "Axle Careers",
+      "platform": "Arbeitnow",
+      "location": "London",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Engineering"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/product-design-london-152596"
+    },
+    {
+      "id": "arbeitnow-ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
+      "title": "AI Benchmark Engineer | Native Language Specialist - Dutch - Remote",
+      "company": "LILT (Production)",
+      "platform": "Arbeitnow",
+      "location": "Netherlands (Remote)",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "postedAt": "2026-12-04T12:40:13.000Z",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741"
+    },
+    {
+      "id": "arbeitnow-director-of-strategic-affairs-emea-london-111758",
+      "title": "Director of Strategic Affairs, EMEA",
+      "company": "Instructure",
+      "platform": "Arbeitnow",
+      "location": "United Kingdom",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Sales & Marketing"
+      ],
+      "postedAt": "2026-12-04T12:40:12.000Z",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/instructure/director-of-strategic-affairs-emea-london-111758"
+    },
+    {
+      "id": "arbeitnow-stage-directeurtrice-artistique-junior-paris-91943",
+      "title": "Stage - Directeur.trice Artistique Junior",
+      "company": "We Are Social 1",
+      "platform": "Arbeitnow",
+      "location": "Paris, France",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Art/Creative",
+        "Marketing and Advertising",
+        "Creative"
+      ],
+      "postedAt": "2026-12-04T11:20:10.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/stage-directeurtrice-artistique-junior-paris-91943"
+    },
+    {
+      "id": "arbeitnow-responsable-de-magasin-alimentaire-h-f-cannes-129791",
+      "title": "Responsable de magasin alimentaire (H/F)",
+      "company": "EXTENTIS GROUPE",
+      "platform": "Arbeitnow",
+      "location": "Cannes",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Management",
+        "Team Leader"
+      ],
+      "postedAt": "2026-12-04T11:01:02.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/extentis-groupe/responsable-de-magasin-alimentaire-h-f-cannes-129791"
+    },
+    {
+      "id": "jobicy-167427",
+      "title": "Senior Risk Analyst",
+      "company": "Paddle",
+      "platform": "Jobicy",
+      "location": "UK",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:32:16+00:00",
+      "url": "https://jobicy.com/jobs/167427-senior-risk-analyst"
+    },
+    {
+      "id": "jobicy-167426",
+      "title": "Brand Performance Marketer",
+      "company": "ChargePoint",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:32:13+00:00",
+      "url": "https://jobicy.com/jobs/167426-brand-performance-marketer"
+    },
+    {
+      "id": "jobicy-167424",
+      "title": "Outbound Account Executive - Vancouver",
+      "company": "Lightspeed Commerce",
+      "platform": "Jobicy",
+      "location": "Canada",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:54+00:00",
+      "url": "https://jobicy.com/jobs/167424-outbound-account-executive-vancouver"
+    },
+    {
+      "id": "jobicy-167423",
+      "title": "Contract Development Manager",
+      "company": "Evio Pharmacy Solutions",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:51+00:00",
+      "url": "https://jobicy.com/jobs/167423-contract-development-manager"
+    },
+    {
+      "id": "jobicy-167422",
+      "title": "Enterprise Account Executive - DC Metro",
+      "company": "Glow",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:48+00:00",
+      "url": "https://jobicy.com/jobs/167422-enterprise-account-executive-dc-metro"
+    },
+    {
+      "id": "jobicy-167421",
+      "title": "Senior Financial Operations Analyst",
+      "company": "Filigran",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:46+00:00",
+      "url": "https://jobicy.com/jobs/167421-senior-financial-operations-analyst"
+    },
+    {
+      "id": "jobicy-167420",
+      "title": "Senior Brand Designer, Systems & AI",
+      "company": "Paddle",
+      "platform": "Jobicy",
+      "location": "Canada",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:44+00:00",
+      "url": "https://jobicy.com/jobs/167420-senior-brand-designer-systems-ai"
+    },
+    {
+      "id": "jobicy-167419",
+      "title": "Alliance Marketing Manager",
+      "company": "ChargePoint",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:41+00:00",
+      "url": "https://jobicy.com/jobs/167419-alliance-marketing-manager"
+    },
+    {
+      "id": "jobicy-167417",
+      "title": "Senior Field Sales Representative - The Hague",
+      "company": "Lightspeed Commerce",
+      "platform": "Jobicy",
+      "location": "Netherlands",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:38+00:00",
+      "url": "https://jobicy.com/jobs/167417-senior-field-sales-representative-the-hague"
+    },
+    {
+      "id": "jobicy-167416",
+      "title": "Assistant General Counsel",
+      "company": "Evio Pharmacy Solutions",
+      "platform": "Jobicy",
+      "location": "USA",
+      "salary": "Competitive",
+      "type": "Full-Time",
+      "tags": [],
+      "postedAt": "2026-12-04T10:31:36+00:00",
+      "url": "https://jobicy.com/jobs/167416-assistant-general-counsel"
+    },
+    {
+      "id": "arbeitnow-integrateur-technique-cdd-h-f-longue-duree-berre-letang-389163",
+      "title": "Intégrateur Technique CDD H/F ( Longue durée)",
+      "company": "Edl",
+      "platform": "Arbeitnow",
+      "location": "Berre-l'Étang",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "System and Network Administration"
+      ],
+      "postedAt": "2026-12-04T10:31:24.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/edl/integrateur-technique-cdd-h-f-longue-duree-berre-letang-389163"
+    },
+    {
+      "id": "jobicy-167415",
+      "title": "SMM&Comms Specialist",
       "company": "Solidgate",
       "platform": "Jobicy",
       "location": "Poland,  Ukraine",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T04:36:26+00:00",
-      "url": "https://jobicy.com/jobs/166918-middle-senior-general-qa-engineer-java"
+      "postedAt": "2026-12-04T10:22:17+00:00",
+      "url": "https://jobicy.com/jobs/167415-smm-comms-specialist"
     },
     {
-      "id": "jobicy-166917",
-      "title": "Strategic Account Executive, Korea — Advertising and Entertainment",
-      "company": "Higgsfield",
+      "id": "jobicy-167414",
+      "title": "Field Sales Representative - Nottingham",
+      "company": "Teya",
       "platform": "Jobicy",
-      "location": "South Korea",
+      "location": "UK",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T04:36:09+00:00",
-      "url": "https://jobicy.com/jobs/166917-strategic-account-executive-korea-advertising-and-entertainment"
+      "postedAt": "2026-12-04T10:22:02+00:00",
+      "url": "https://jobicy.com/jobs/167414-field-sales-representative-nottingham"
     },
     {
-      "id": "jobicy-166913",
-      "title": "Strategic Account Executive, UK & Ireland — Video Production, Media and Games",
-      "company": "Higgsfield",
-      "platform": "Jobicy",
-      "location": "Ireland,  UK",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T04:35:44+00:00",
-      "url": "https://jobicy.com/jobs/166913-strategic-account-executive-uk-ireland-video-production-media-and-games"
-    },
-    {
-      "id": "jobicy-166912",
-      "title": "Director of Talent Analytics",
-      "company": "Canonical",
-      "platform": "Jobicy",
-      "location": "EMEA",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T04:35:42+00:00",
-      "url": "https://jobicy.com/jobs/166912-director-of-talent-analytics"
-    },
-    {
-      "id": "jobicy-166911",
-      "title": "Application Security Engineer",
-      "company": "Solidgate",
+      "id": "jobicy-167412",
+      "title": "Research Nurse Coordinator - EU",
+      "company": "Anteris Technologies",
       "platform": "Jobicy",
       "location": "Europe",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T04:35:40+00:00",
-      "url": "https://jobicy.com/jobs/166911-application-security-engineer-4"
+      "postedAt": "2026-12-04T10:21:23+00:00",
+      "url": "https://jobicy.com/jobs/167412-research-nurse-coordinator-eu"
     },
     {
-      "id": "jobicy-166910",
-      "title": "Business Development Representative",
-      "company": "Smartling",
+      "id": "jobicy-167411",
+      "title": "Social & Motion Brand Designer",
+      "company": "OKX",
       "platform": "Jobicy",
-      "location": "Ireland",
+      "location": "EMEA",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T04:35:37+00:00",
-      "url": "https://jobicy.com/jobs/166910-business-development-representative-29"
+      "postedAt": "2026-12-04T10:21:03+00:00",
+      "url": "https://jobicy.com/jobs/167411-social-motion-brand-designer"
     },
     {
-      "id": "jobicy-166909",
-      "title": "Senior Frontend Engineer",
-      "company": "Venn",
+      "id": "jobicy-167406",
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "company": "Grafana Labs",
       "platform": "Jobicy",
-      "location": "Poland",
+      "location": "UK",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T04:35:35+00:00",
-      "url": "https://jobicy.com/jobs/166909-senior-frontend-engineer-4"
+      "postedAt": "2026-12-04T10:20:39+00:00",
+      "url": "https://jobicy.com/jobs/167406-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote"
     },
     {
-      "id": "arbeitnow-director-market-growth-strategy-molecule-to-market-lab-automation-151250",
-      "title": "Director, Market Growth Strategy, Molecule to Market (Lab Automation)",
-      "company": "Dotmatics",
+      "id": "arbeitnow-head-of-affiliation-influence-marketing-paris-358423",
+      "title": "Head of Affiliation & Influence Marketing",
+      "company": "French Mush",
+      "platform": "Arbeitnow",
+      "location": "Paris",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [
+        "Online Marketing"
+      ],
+      "postedAt": "2026-12-04T10:01:04.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/french-mush/head-of-affiliation-influence-marketing-paris-358423"
+    },
+    {
+      "id": "arbeitnow-senior-vendor-manager-bpo-support-scaled-operations-465591",
+      "title": "Senior Vendor Manager (BPO) - Support & Scaled Operations",
+      "company": "mewssystems",
       "platform": "Arbeitnow",
       "location": "Remote",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Sales"
+        "Customer Success"
       ],
-      "postedAt": "2026-12-04T03:55:23.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dotmatics/director-market-growth-strategy-molecule-to-market-lab-automation-151250"
+      "postedAt": "2026-12-04T09:55:17.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mewssystems/senior-vendor-manager-bpo-support-scaled-operations-465591"
     },
     {
-      "id": "arbeitnow-senior-account-manager-amsterdam-424144",
-      "title": "Senior Account Manager",
-      "company": "Flexport",
+      "id": "arbeitnow-field-marketing-manager-france-paris-428104",
+      "title": "Field Marketing Manager - France (f/m/d)",
+      "company": "Apaleo",
       "platform": "Arbeitnow",
-      "location": "Amsterdam",
+      "location": "Paris, France",
+      "salary": "Competitive",
+      "type": "Full-time",
+      "tags": [],
+      "postedAt": "2026-12-04T09:45:31.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/apaleo/field-marketing-manager-france-paris-428104"
+    },
+    {
+      "id": "arbeitnow-open-application-paris-325578",
+      "title": "Open Application",
+      "company": "Photoroom",
+      "platform": "Arbeitnow",
+      "location": "Paris",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Account Management"
+        "General"
       ],
-      "postedAt": "2026-12-04T03:55:23.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/flexport/senior-account-manager-amsterdam-424144"
+      "postedAt": "2026-12-04T09:40:13.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/photoroom/open-application-paris-325578"
     },
     {
-      "id": "arbeitnow-lead-product-owner-251215",
-      "title": "Lead Product Owner",
-      "company": "Wpp",
-      "platform": "Arbeitnow",
-      "location": "Remote",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Technology & Innovation"
-      ],
-      "postedAt": "2026-12-04T03:55:22.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wpp/lead-product-owner-251215"
-    },
-    {
-      "id": "arbeitnow-senior-adobe-application-consultant-london-85825",
-      "title": "Senior Adobe Application Consultant",
-      "company": "Map",
-      "platform": "Arbeitnow",
-      "location": "London",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Technology & Innovation"
-      ],
-      "postedAt": "2026-12-04T03:55:22.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-adobe-application-consultant-london-85825"
-    },
-    {
-      "id": "arbeitnow-account-executive-enterprise-amsterdam-401119",
-      "title": "Account Executive, Enterprise",
-      "company": "Flexport",
-      "platform": "Arbeitnow",
-      "location": "Amsterdam",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Sales"
-      ],
-      "postedAt": "2026-12-04T03:55:22.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/flexport/account-executive-enterprise-amsterdam-401119"
-    },
-    {
-      "id": "arbeitnow-machine-learning-intern-london-85995",
-      "title": "Machine Learning Intern",
-      "company": "Epicgames",
-      "platform": "Arbeitnow",
-      "location": "London",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Engineering Specialist"
-      ],
-      "postedAt": "2026-12-04T03:55:20.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/machine-learning-intern-london-85995"
-    },
-    {
-      "id": "arbeitnow-lead-content-specialist-analytics-automation-212052",
-      "title": "Lead Content Specialist Analytics & Automation",
-      "company": "tripadvisor",
-      "platform": "Arbeitnow",
-      "location": "Remote",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Legal"
-      ],
-      "postedAt": "2026-12-04T03:55:20.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/lead-content-specialist-analytics-automation-212052"
-    },
-    {
-      "id": "arbeitnow-sr-counsel-product-uk-eu-london-306658",
-      "title": "Sr. Counsel - Product (UK & EU)",
-      "company": "Payward",
-      "platform": "Arbeitnow",
-      "location": "United Kingdom",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Legal"
-      ],
-      "postedAt": "2026-12-04T03:43:01.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/sr-counsel-product-uk-eu-london-306658"
-    },
-    {
-      "id": "arbeitnow-senior-sales-lead-custody-wealth-management-london-469217",
-      "title": "Senior Sales Lead, Custody & Wealth Management",
-      "company": "Payward",
-      "platform": "Arbeitnow",
-      "location": "United Kingdom",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Business Expansion"
-      ],
-      "postedAt": "2026-12-04T03:43:01.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/senior-sales-lead-custody-wealth-management-london-469217"
-    },
-    {
-      "id": "arbeitnow-head-of-product-zurich-358825",
-      "title": "Head of Product",
-      "company": "BLP Digital AG",
-      "platform": "Arbeitnow",
-      "location": "Zurich",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Engineering"
-      ],
-      "postedAt": "2026-12-04T03:43:01.000Z",
-      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/head-of-product-zurich-358825"
-    },
-    {
-      "id": "arbeitnow-senior-technical-account-manager-strategic-services-emea-united-kingdom-294917",
-      "title": "Senior Technical Account Manager - Strategic Services (EMEA)",
-      "company": "Clickup",
-      "platform": "Arbeitnow",
-      "location": "United Kingdom",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Customer Experience"
-      ],
-      "postedAt": "2026-12-04T03:43:00.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/clickup/senior-technical-account-manager-strategic-services-emea-united-kingdom-294917"
-    },
-    {
-      "id": "arbeitnow-accounts-payable-fixed-term-contract-london-82499",
-      "title": "Accounts Payable - Fixed Term Contract",
-      "company": "Kraken",
-      "platform": "Arbeitnow",
-      "location": "London, UK",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Finance"
-      ],
-      "postedAt": "2026-12-04T03:43:00.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/accounts-payable-fixed-term-contract-london-82499"
-    },
-    {
-      "id": "arbeitnow-technical-programme-manager-paris-119381",
-      "title": "Technical Programme Manager",
-      "company": "Kraken",
+      "id": "arbeitnow-account-executive-public-sector-paris-france-44317",
+      "title": "Account Executive 🇫🇷 (Public Sector)",
+      "company": "Alan",
       "platform": "Arbeitnow",
       "location": "Paris, France",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Tech Development"
+        "Sales 🇫🇷"
       ],
-      "postedAt": "2026-12-04T03:43:00.000Z",
-      "url": "https://www.arbeitnow.fr/jobs/companies/kraken/technical-programme-manager-paris-119381"
+      "postedAt": "2026-12-04T09:40:11.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/account-executive-public-sector-paris-france-44317"
     },
     {
-      "id": "arbeitnow-senior-electrical-engineer-pulsed-power-systems-darmstadt-194296",
-      "title": "Senior Electrical Engineer - Pulsed Power Systems (f/m/d)",
-      "company": "Focused",
+      "id": "arbeitnow-care-expert-france-anywhere-in-france-312257",
+      "title": "Care Expert - France 🇫🇷",
+      "company": "Alan",
       "platform": "Arbeitnow",
-      "location": "Darmstadt, DE",
+      "location": "Anywhere in France",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Engineering"
+        "Care"
       ],
-      "postedAt": "2026-12-04T03:42:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-electrical-engineer-pulsed-power-systems-darmstadt-194296"
+      "postedAt": "2026-12-04T09:40:11.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/care-expert-france-anywhere-in-france-312257"
     },
     {
-      "id": "arbeitnow-fixed-assets-manager-darmstadt-499913",
-      "title": "Fixed Assets Manager (f/m/d)",
-      "company": "Focused",
+      "id": "arbeitnow-ingenieur-avant-vente-cvc-h-f-paris-129090",
+      "title": "Ingénieur Avant-Vente CVC H/F",
+      "company": "MDC RECRUTEMENT",
       "platform": "Arbeitnow",
-      "location": "Darmstadt, DE",
+      "location": "Paris, Île-de-France, France",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Finance"
+        "Ventes / Achats / Marketing"
       ],
-      "postedAt": "2026-12-04T03:42:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/fixed-assets-manager-darmstadt-499913"
+      "postedAt": "2026-12-04T09:31:16.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mdc-recrutement/ingenieur-avant-vente-cvc-h-f-paris-129090"
     },
     {
-      "id": "arbeitnow-senior-credit-analyst-london-36029",
-      "title": "Senior Credit Analyst",
-      "company": "9Fin",
+      "id": "arbeitnow-ingenieur-avant-vente-datacenter-h-f-paris-140728",
+      "title": "Ingénieur Avant-Vente Datacenter H/F",
+      "company": "MDC RECRUTEMENT",
       "platform": "Arbeitnow",
-      "location": "London",
+      "location": "Paris, Île-de-France, France",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Credit"
+        "Ventes / Achats / Marketing"
       ],
-      "postedAt": "2026-12-04T03:42:59.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-credit-analyst-london-36029"
+      "postedAt": "2026-12-04T09:31:16.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mdc-recrutement/ingenieur-avant-vente-datacenter-h-f-paris-140728"
     },
     {
-      "id": "arbeitnow-remote-gtm-enablement-onboarding-operations-244705",
-      "title": "GTM Enablement - Onboarding & Operations",
-      "company": "ElevenLabs",
+      "id": "arbeitnow-field-engineer-altendorf-118485",
+      "title": "Field Engineer (m/w/x)",
+      "company": "Rotzinger Group",
       "platform": "Arbeitnow",
-      "location": "Remote",
+      "location": "Altendorf, Schwyz, Schweiz",
       "salary": "Competitive",
       "type": "Full-time",
       "tags": [
-        "Revenue"
+        "Transver"
       ],
-      "postedAt": "2026-12-04T03:42:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705"
+      "postedAt": "2026-12-04T09:31:13.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-118485"
     },
     {
-      "id": "arbeitnow-senior-account-executive-agentic-services-london-201688",
-      "title": "Senior Account Executive, Agentic Services",
-      "company": "Pencil",
-      "platform": "Arbeitnow",
-      "location": "United Kingdom - Remote",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Growth"
-      ],
-      "postedAt": "2026-12-04T03:42:58.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pencil/senior-account-executive-agentic-services-london-201688"
-    },
-    {
-      "id": "arbeitnow-lead-product-manager-united-kingdom-92402",
-      "title": "Lead Product Manager",
-      "company": "Midnite",
-      "platform": "Arbeitnow",
-      "location": "United Kingdom",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Product"
-      ],
-      "postedAt": "2026-12-04T03:42:58.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/midnite/lead-product-manager-united-kingdom-92402"
-    },
-    {
-      "id": "arbeitnow-complaints-specialist-brighton-428891",
-      "title": "Complaints Specialist",
-      "company": "Motorway",
-      "platform": "Arbeitnow",
-      "location": "Brighton",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Dealer Services"
-      ],
-      "postedAt": "2026-12-04T03:42:57.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/complaints-specialist-brighton-428891"
-    },
-    {
-      "id": "arbeitnow-customer-experience-specialist-brighton-354178",
-      "title": "Customer Experience Specialist",
-      "company": "Motorway",
-      "platform": "Arbeitnow",
-      "location": "Brighton",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Dealer Services"
-      ],
-      "postedAt": "2026-12-04T03:42:57.000Z",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/customer-experience-specialist-brighton-354178"
-    },
-    {
-      "id": "arbeitnow-software-architect-eindhoven-299830",
-      "title": "Software Architect",
-      "company": "Invisix",
-      "platform": "Arbeitnow",
-      "location": "Eindhoven, Noord-Brabant, Netherlands",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Engineering"
-      ],
-      "postedAt": "2026-12-04T03:31:50.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/invisix/software-architect-eindhoven-299830"
-    },
-    {
-      "id": "arbeitnow-chief-of-staff-eindhoven-133753",
-      "title": "Chief of Staff",
-      "company": "Invisix",
-      "platform": "Arbeitnow",
-      "location": "Eindhoven, Noord-Brabant, Netherlands",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:31:50.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/invisix/chief-of-staff-eindhoven-133753"
-    },
-    {
-      "id": "arbeitnow-algorithm-architect-eindhoven-327168",
-      "title": "Algorithm Architect",
-      "company": "Invisix",
-      "platform": "Arbeitnow",
-      "location": "Eindhoven, Noord-Brabant, Netherlands",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:31:50.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/invisix/algorithm-architect-eindhoven-327168"
-    },
-    {
-      "id": "arbeitnow-software-design-engineer-eindhoven-150830",
-      "title": "Software Design Engineer",
-      "company": "Invisix",
-      "platform": "Arbeitnow",
-      "location": "Eindhoven, Noord-Brabant, Netherlands",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Engineering"
-      ],
-      "postedAt": "2026-12-04T03:31:50.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/invisix/software-design-engineer-eindhoven-150830"
-    },
-    {
-      "id": "arbeitnow-hpc-compute-infrastructure-engineer-eindhoven-24286",
-      "title": "HPC & Compute Infrastructure Engineer",
-      "company": "Invisix",
-      "platform": "Arbeitnow",
-      "location": "Eindhoven, Noord-Brabant, Netherlands",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "Engineering"
-      ],
-      "postedAt": "2026-12-04T03:31:50.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/invisix/hpc-compute-infrastructure-engineer-eindhoven-24286"
-    },
-    {
-      "id": "arbeitnow-quality-assurance-engineer-space-noordwijk-359763",
-      "title": "Quality Assurance Engineer (Space)",
-      "company": "ATG Europe",
-      "platform": "Arbeitnow",
-      "location": "Noordwijk, Zuid-Holland, Netherlands",
-      "salary": "Competitive",
-      "type": "Full-time",
-      "tags": [
-        "ATG Engineering"
-      ],
-      "postedAt": "2026-12-04T03:31:45.000Z",
-      "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/quality-assurance-engineer-space-noordwijk-359763"
-    },
-    {
-      "id": "jobicy-165407",
-      "title": "Key Account Manager (Sephora)",
-      "company": "SharkNinja",
+      "id": "jobicy-167404",
+      "title": "Invoice Finance Business Development Manager",
+      "company": "Allica Bank",
       "platform": "Jobicy",
-      "location": "USA",
+      "location": "UK",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:30:25+00:00",
-      "url": "https://jobicy.com/jobs/165407-key-account-manager-sephora"
+      "postedAt": "2026-12-04T09:22:39+00:00",
+      "url": "https://jobicy.com/jobs/167404-invoice-finance-business-development-manager"
     },
     {
-      "id": "jobicy-158830",
-      "title": "Developer Relations Engineer (New York, NY)",
-      "company": "Supabase",
+      "id": "jobicy-167403",
+      "title": "Patient A.R. Support Specialist",
+      "company": "Distro",
       "platform": "Jobicy",
-      "location": "USA",
+      "location": "Philippines",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:30:09+00:00",
-      "url": "https://jobicy.com/jobs/158830-developer-relations-engineer-new-york-ny"
+      "postedAt": "2026-12-04T09:22:37+00:00",
+      "url": "https://jobicy.com/jobs/167403-patient-a-r-support-specialist"
     },
     {
-      "id": "jobicy-158827",
-      "title": "Partner Success Director",
-      "company": "Cresta",
+      "id": "jobicy-167401",
+      "title": "Head of Foundation",
+      "company": "Arbitrum Foundation",
       "platform": "Jobicy",
-      "location": "USA",
+      "location": "APAC,  Europe",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:30:07+00:00",
-      "url": "https://jobicy.com/jobs/158827-partner-success-director"
+      "postedAt": "2026-12-04T09:22:15+00:00",
+      "url": "https://jobicy.com/jobs/167401-head-of-foundation"
     },
     {
-      "id": "jobicy-158826",
-      "title": "Partner Solutions Architect , AI Builder",
-      "company": "Supabase",
+      "id": "jobicy-167400",
+      "title": "Europe Learning Partner",
+      "company": "Playlab",
       "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:30:05+00:00",
-      "url": "https://jobicy.com/jobs/158826-partner-solutions-architect-ai-builder"
-    },
-    {
-      "id": "jobicy-158823",
-      "title": "Paid Search Manager (B2B)",
-      "company": "Wpromote",
-      "platform": "Jobicy",
-      "location": "USA",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:30:03+00:00",
-      "url": "https://jobicy.com/jobs/158823-paid-search-manager-b2b"
-    },
-    {
-      "id": "jobicy-158832",
-      "title": "Senior Digital Project Manager",
-      "company": "Wpromote",
-      "platform": "Jobicy",
-      "location": "USA",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:54+00:00",
-      "url": "https://jobicy.com/jobs/158832-senior-digital-project-manager"
-    },
-    {
-      "id": "jobicy-158831",
-      "title": "Principal Partner Solutions Consultant",
-      "company": "Cresta",
-      "platform": "Jobicy",
-      "location": "USA",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:52+00:00",
-      "url": "https://jobicy.com/jobs/158831-principal-partner-solutions-consultant"
-    },
-    {
-      "id": "jobicy-158808",
-      "title": "AI Trainers Network - Vietnamese",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:50+00:00",
-      "url": "https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese"
-    },
-    {
-      "id": "jobicy-158807",
-      "title": "AI Trainers Network - Uzbek",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:48+00:00",
-      "url": "https://jobicy.com/jobs/158807-ai-trainers-network-uzbek"
-    },
-    {
-      "id": "jobicy-158806",
-      "title": "AI Trainers Network - Ukrainian",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:46+00:00",
-      "url": "https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian"
-    },
-    {
-      "id": "jobicy-158805",
-      "title": "AI Trainers Network - Twi",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:44+00:00",
-      "url": "https://jobicy.com/jobs/158805-ai-trainers-network-twi"
-    },
-    {
-      "id": "jobicy-158804",
-      "title": "AI Trainers Network - Turkish",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
+      "location": "Europe",
       "salary": "Competitive",
       "type": "Contract",
       "tags": [],
-      "postedAt": "2026-12-04T03:29:42+00:00",
-      "url": "https://jobicy.com/jobs/158804-ai-trainers-network-turkish"
+      "postedAt": "2026-12-04T09:22:13+00:00",
+      "url": "https://jobicy.com/jobs/167400-europe-learning-partner"
     },
     {
-      "id": "jobicy-158803",
-      "title": "AI Trainers Network - Thai",
-      "company": "Welo Global",
+      "id": "jobicy-167399",
+      "title": "Relationship Manager - Merseyside",
+      "company": "Allica Bank",
       "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Contract",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:40+00:00",
-      "url": "https://jobicy.com/jobs/158803-ai-trainers-network-thai"
-    },
-    {
-      "id": "jobicy-158802",
-      "title": "AI Trainers Network - Tagalog",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Contract",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:38+00:00",
-      "url": "https://jobicy.com/jobs/158802-ai-trainers-network-tagalog"
-    },
-    {
-      "id": "jobicy-158801",
-      "title": "AI Trainers Network - Swedish",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
+      "location": "UK",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:29:36+00:00",
-      "url": "https://jobicy.com/jobs/158801-ai-trainers-network-swedish"
+      "postedAt": "2026-12-04T09:22:11+00:00",
+      "url": "https://jobicy.com/jobs/167399-relationship-manager-merseyside"
     },
     {
-      "id": "jobicy-158817",
-      "title": "Application Security Engineer, Generative AI",
-      "company": "Liftoff",
+      "id": "jobicy-167398",
+      "title": "Technical Support Engineer 2",
+      "company": "Twilio",
       "platform": "Jobicy",
-      "location": "Canada,  USA",
+      "location": "Ireland",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:29:29+00:00",
-      "url": "https://jobicy.com/jobs/158817-application-security-engineer-generative-ai"
+      "postedAt": "2026-12-04T09:22:09+00:00",
+      "url": "https://jobicy.com/jobs/167398-technical-support-engineer-2-3"
     },
     {
-      "id": "jobicy-158816",
-      "title": "Paid Search Manager",
-      "company": "Wpromote",
+      "id": "jobicy-167397",
+      "title": "Inside Sales Service Representative",
+      "company": "Distro",
       "platform": "Jobicy",
-      "location": "USA",
+      "location": "Poland",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:29:27+00:00",
-      "url": "https://jobicy.com/jobs/158816-paid-search-manager"
+      "postedAt": "2026-12-04T09:22:06+00:00",
+      "url": "https://jobicy.com/jobs/167397-inside-sales-service-representative"
     },
     {
-      "id": "jobicy-158811",
-      "title": "Demand Generation Manager, NOAM",
-      "company": "Zone &#038; Co",
+      "id": "jobicy-167394",
+      "title": "Head of Ecosystem Growth",
+      "company": "Arbitrum Foundation",
       "platform": "Jobicy",
-      "location": "Canada,  USA",
+      "location": "APAC,  Europe",
       "salary": "Competitive",
       "type": "Full-Time",
       "tags": [],
-      "postedAt": "2026-12-04T03:29:25+00:00",
-      "url": "https://jobicy.com/jobs/158811-demand-generation-manager-noam"
+      "postedAt": "2026-12-04T09:22:02+00:00",
+      "url": "https://jobicy.com/jobs/167394-head-of-ecosystem-growth"
     },
     {
-      "id": "jobicy-158809",
-      "title": "AI Trainers Network - Welsh",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
+      "id": "arbeitnow-product-marketeer-ai-saas-zurich-421851",
+      "title": "Product Marketeer (AI/SaaS)",
+      "company": "PastaHR",
+      "platform": "Arbeitnow",
+      "location": "Zürich",
       "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:23+00:00",
-      "url": "https://jobicy.com/jobs/158809-ai-trainers-network-welsh"
+      "type": "Full-time",
+      "tags": [
+        "Marketing Manager"
+      ],
+      "postedAt": "2026-12-04T09:00:49.000Z",
+      "url": "https://www.arbeitnow.ch/jobs/companies/pastahr/product-marketeer-ai-saas-zurich-421851"
     },
     {
-      "id": "jobicy-158788",
-      "title": "AI Trainers Network - Maori",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
+      "id": "arbeitnow-senior-business-developer-h-f-paris-227806",
+      "title": "Senior Business Developer H/F",
+      "company": "Reflet Digital",
+      "platform": "Arbeitnow",
+      "location": "Paris",
       "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:21+00:00",
-      "url": "https://jobicy.com/jobs/158788-ai-trainers-network-maori"
+      "type": "Full-time",
+      "tags": [
+        "Business Development"
+      ],
+      "postedAt": "2026-12-04T09:00:48.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/reflet-digital/senior-business-developer-h-f-paris-227806"
     },
     {
-      "id": "jobicy-158787",
-      "title": "AI Trainers Network - Malay",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
+      "id": "arbeitnow-senior-business-developer-h-f-lyon-372992",
+      "title": "Senior Business Developer H/F",
+      "company": "Reflet Digital",
+      "platform": "Arbeitnow",
+      "location": "Lyon",
       "salary": "Competitive",
-      "type": "Contract",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:19+00:00",
-      "url": "https://jobicy.com/jobs/158787-ai-trainers-network-malay"
+      "type": "Full-time",
+      "tags": [
+        "Business Development"
+      ],
+      "postedAt": "2026-12-04T09:00:48.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/reflet-digital/senior-business-developer-h-f-lyon-372992"
     },
     {
-      "id": "jobicy-158784",
-      "title": "AI Trainers Network - Lithuanian",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
+      "id": "arbeitnow-senior-business-developer-h-f-strasbourg-47467",
+      "title": "Senior Business developer H/F",
+      "company": "Reflet Digital",
+      "platform": "Arbeitnow",
+      "location": "Strasbourg",
       "salary": "Competitive",
-      "type": "Contract",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:17+00:00",
-      "url": "https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian"
-    },
-    {
-      "id": "jobicy-158797",
-      "title": "AI Trainers Network - Slovenian",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Contract",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:10+00:00",
-      "url": "https://jobicy.com/jobs/158797-ai-trainers-network-slovenian"
-    },
-    {
-      "id": "jobicy-158796",
-      "title": "AI Trainers Network - Slovak",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:08+00:00",
-      "url": "https://jobicy.com/jobs/158796-ai-trainers-network-slovak"
-    },
-    {
-      "id": "jobicy-158795",
-      "title": "AI Trainers Network - Serbian",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:06+00:00",
-      "url": "https://jobicy.com/jobs/158795-ai-trainers-network-serbian"
-    },
-    {
-      "id": "jobicy-158793",
-      "title": "AI Trainers Network - Portuguese",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Contract",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:04+00:00",
-      "url": "https://jobicy.com/jobs/158793-ai-trainers-network-portuguese"
-    },
-    {
-      "id": "jobicy-158792",
-      "title": "AI Trainers Network - Polish",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:02+00:00",
-      "url": "https://jobicy.com/jobs/158792-ai-trainers-network-polish"
-    },
-    {
-      "id": "jobicy-158791",
-      "title": "AI Trainers Network - Persian",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Full-Time",
-      "tags": [],
-      "postedAt": "2026-12-04T03:29:00+00:00",
-      "url": "https://jobicy.com/jobs/158791-ai-trainers-network-persian"
-    },
-    {
-      "id": "jobicy-158790",
-      "title": "AI Trainers Network - Norwegian",
-      "company": "Welo Global",
-      "platform": "Jobicy",
-      "location": "Anywhere",
-      "salary": "Competitive",
-      "type": "Contract",
-      "tags": [],
-      "postedAt": "2026-12-04T03:28:59+00:00",
-      "url": "https://jobicy.com/jobs/158790-ai-trainers-network-norwegian"
+      "type": "Full-time",
+      "tags": [
+        "Business Development"
+      ],
+      "postedAt": "2026-12-04T08:31:17.000Z",
+      "url": "https://www.arbeitnow.fr/jobs/companies/reflet-digital/senior-business-developer-h-f-strasbourg-47467"
     }
   ]
 }
